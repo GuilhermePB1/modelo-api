@@ -22,7 +22,7 @@ Exemplo de API REST usando Node.js, Express e Sequelize com MySQL.
 
 1. Clone o repositório:
 ```bash
-git clone <seu-repositorio>
+git clone https://github.com/GuilhermePB1/modelo-api
 cd teste
 ```
 
